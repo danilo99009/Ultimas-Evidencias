@@ -1,0 +1,39 @@
+Inicio de la prueba: 2026-12-08T20:07:25.594777800
+Página de productos abierta - 2026-12-08T20:07:33.704580900
+Término buscado: jean - 2026-12-08T20:07:33.940588400
+ERROR: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="button" id="submit_search" class="btn btn-default btn-lg">...</button> is not clickable at point (547, 473). Other element would receive the click: <iframe id="aswift_3" name="aswift_3" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 728px !important; height: 90px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="728" height="90" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/html/r20261208/r20190131/zrt_lookup_fy2021.html#RS-1-&amp;adk=1812271801&amp;client=ca-pub-1677597403311019&amp;fa=1&amp;ifi=4&amp;uci=a!4&amp;btvi=2" data-google-container-id="a!4" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CLi_8qmRxZgDFeG0ywEdmV4Hwg" data-load-complete="true"></iframe>
+  (Session info: chrome=159.0.8154.59)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25d229bed4490013cb64bea5507b0504, clickElement {id=f.CEF3A6F9F6ABE8F90FA39BA787D4CD67.d.83E3A83609E3B4107A1277461AD5A234.e.56}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:\Users\danie\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53951}, goog:processID: 11896, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53951/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (25d229bed4490013cb64bea5507b0504)] -> id: submit_search]
+Session ID: 25d229bed4490013cb64bea5507b0504 - 2026-12-08T20:07:35.399146100
+Fin de la prueba: 2026-12-08T20:07:35.405142700
+Inicio de la prueba: 2026-12-08T20:08:18.714479900
+Página de productos abierta - 2026-12-08T20:08:24.358586700
+Término buscado: jean - 2026-12-08T20:08:25.123568400
+Clic en Search - 2026-12-08T20:08:34.226555700
+Encabezado encontrado: SEARCHED PRODUCTS - 2026-12-08T20:08:34.340565100
+Validación exitosa: resultados encontrados - 2026-12-08T20:08:34.340565100
+Fin de la prueba: 2026-12-08T20:08:34.341561600
+Inicio de la prueba: 2026-12-08T20:09:06.533351
+Página de productos abierta - 2026-12-08T20:09:21.101589300
+Término buscado: jean - 2026-12-08T20:09:21.378655400
+Fin de la prueba: 2026-12-08T20:09:22.681444800
+Inicio de la prueba: 2026-12-08T20:12:13.537129200
+Página de productos abierta - 2026-12-08T20:12:24.018128
+Término buscado: jean - 2026-12-08T20:12:24.912124900
+Clic en Search - 2026-12-08T20:12:29.454127800
+Encabezado encontrado: SEARCHED PRODUCTS - 2026-12-08T20:12:30.248768800
+Validación exitosa: resultados encontrados - 2026-12-08T20:12:30.248768800
+Fin de la prueba: 2026-12-08T20:12:30.248768800
+
+Inicio de la prueba: 2026-12-08T20:37:57.722299900
+Página de productos abierta - 2026-12-08T20:38:08.504964800
+Término buscado: jean - 2026-12-08T20:38:09.850958300
+Clic en Search - 2026-12-08T20:38:18.888081300
+Encabezado encontrado: SEARCHED PRODUCTS - 2026-12-08T20:38:18.990497900
+Validación exitosa: resultados encontrados - 2026-12-08T20:38:18.990497900
+Fin de la prueba: 2026-12-08T20:38:18.992515500
